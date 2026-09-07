@@ -1,0 +1,375 @@
+{
+  "User": [
+    {
+      "name": "BuildLink Administrator",
+      "email": "admin@buildlink.com",
+      "password": "$2a$10$/6KDF2UB3Lnf15xvWXtnjeG49OXF2cOvGipGE8XCcuMNR0E8rpJMy",
+      "role": "super_admin",
+      "phoneNumber": "+919999888877",
+      "isApproved": true,
+      "walletBalance": 0,
+      "_id": "mock_grd0nzapy",
+      "createdAt": "2026-07-28T07:13:11.201Z"
+    },
+    {
+      "name": "Amit Mehta (Green Valley Owner)",
+      "email": "amit@buildlink.com",
+      "password": "$2a$10$9aHbHh1tyGoF5QX/vrgWjeIXx.NHNKEEauTBU60LSSiiYZeWT9DV6",
+      "role": "society_admin",
+      "phoneNumber": "+919888112233",
+      "isApproved": true,
+      "walletBalance": 0,
+      "_id": "mock_1qoy4znyq",
+      "createdAt": "2026-07-28T07:13:11.254Z"
+    },
+    {
+      "name": "Advait Deshpande",
+      "email": "advait@buildlink.com",
+      "password": "$2a$10$LMlRqGLE1nVsAZuRlaQ5de0zk2mT3UbVdsiCLRfRFTKZ2DHqRh.bS",
+      "role": "resident",
+      "phoneNumber": "+919822457890",
+      "isApproved": true,
+      "walletBalance": 75000,
+      "_id": "mock_ifuht6a7j",
+      "createdAt": "2026-07-28T07:13:11.308Z"
+    },
+    {
+      "name": "Rahul Patil",
+      "email": "rahul@buildlink.com",
+      "password": "$2a$10$9MTQfLdMejWlrTFKchwwxeqWJF/Zr9xKBIc1gF8vGMt6lJpPtAhGy",
+      "role": "resident",
+      "phoneNumber": "+919811654321",
+      "isApproved": true,
+      "walletBalance": 30000,
+      "_id": "mock_v1yi0gpfz",
+      "createdAt": "2026-07-28T07:13:11.361Z"
+    },
+    {
+      "name": "Ramesh Jadhav (Shivshakti Cement Suppliers)",
+      "email": "ramesh@buildlink.com",
+      "password": "$2a$10$ze7NCO2an8E9V4wSmcEw3e0gOq5pOw7pNK4COhwY2dhPxVUf8DaN.",
+      "role": "supplier",
+      "phoneNumber": "+919422001122",
+      "isApproved": true,
+      "walletBalance": 0,
+      "_id": "mock_melbeoiix",
+      "createdAt": "2026-07-28T07:13:11.415Z"
+    },
+    {
+      "name": "Sanjay Kulkarni (Maharashtra Steel Traders)",
+      "email": "sanjay@buildlink.com",
+      "password": "$2a$10$eSgl/v2yIzHgPM.hzq3PUuLETohHb7SDypEfkbxN1TjY86jqIZD3G",
+      "role": "supplier",
+      "phoneNumber": "+919422556677",
+      "isApproved": true,
+      "walletBalance": 0,
+      "_id": "mock_ly40gh9c2",
+      "createdAt": "2026-07-28T07:13:11.469Z"
+    },
+    {
+      "name": "Prakash Shinde (Perfect Paint Solutions)",
+      "email": "prakash@buildlink.com",
+      "password": "$2a$10$5wV3DXdf/R8RCBYp.3cV1uVowulS9HuRTesTbwxdcjxaspw0XFgUG",
+      "role": "supplier",
+      "phoneNumber": "+919890123456",
+      "isApproved": true,
+      "walletBalance": 0,
+      "_id": "mock_goamn3te7",
+      "createdAt": "2026-07-28T07:13:11.523Z"
+    },
+    {
+      "name": "Ravi Kumar (Quick Plumbing)",
+      "email": "plumber@buildlink.com",
+      "password": "$2a$10$dJ7dTp8csSyYjAEECRToYOKLGjowgZVe5kMBNkyg8fJ8XJTdIiZmq",
+      "role": "supplier",
+      "phoneNumber": "+917070707070",
+      "isApproved": true,
+      "walletBalance": 0,
+      "_id": "mock_p0febzk0t",
+      "createdAt": "2026-07-28T07:13:11.577Z"
+    },
+    {
+      "name": "Karan Singh (Karan Electricals)",
+      "email": "electrician@buildlink.com",
+      "password": "$2a$10$MxEPpIQPJ0MF6zUyxQY0VON4alLN/CXnySAhEid.DoLiU6WsY9pmy",
+      "role": "supplier",
+      "phoneNumber": "+918080808080",
+      "isApproved": true,
+      "walletBalance": 0,
+      "_id": "mock_5717yv96a",
+      "createdAt": "2026-07-28T07:13:11.630Z"
+    },
+    {
+      "name": "Advait Deshpande",
+      "email": "advaitdeshpande25@gmail.com",
+      "password": "$2a$10$La9RqyDXfA4mq12X.Judp.WMcR0wWhDm.QvrHG6ni67ZAQmtEu.g2",
+      "role": "society_admin",
+      "phoneNumber": "+918010484985",
+      "isApproved": false,
+      "walletBalance": 0,
+      "_id": "mock_lkeixc0pd",
+      "createdAt": "2026-07-28T07:17:50.532Z"
+    },
+    {
+      "name": "krish",
+      "email": "xyz@gmail.com",
+      "password": "$2a$10$buFy6Ul/Fz1yjLWsVYwjj.bELoIfemEvcdPSFz.22CR/pZgeXeac2",
+      "role": "supplier",
+      "phoneNumber": "8624910075",
+      "isApproved": false,
+      "walletBalance": 0,
+      "_id": "mock_xb6dx37nb",
+      "createdAt": "2026-07-28T08:32:23.882Z"
+    },
+    {
+      "name": "durvas",
+      "email": "durvas123@gmail.com",
+      "password": "$2a$10$BXsbcQ1sNLk0rB/W/nJFzOLq1OmFkFbdRDjJH.4iizFhCwUgG/BM.",
+      "role": "resident",
+      "phoneNumber": "9604302482",
+      "isApproved": false,
+      "walletBalance": 5000,
+      "_id": "mock_oc6iabfvi",
+      "createdAt": "2026-07-29T04:24:19.724Z"
+    }
+  ],
+  "Society": [
+    {
+      "name": "Green Valley Society",
+      "address": "Near NIBM Road, Kondhwa",
+      "city": "Pune",
+      "coordinates": {
+        "lat": 18.477,
+        "lng": 73.8906
+      },
+      "totalFlats": 250,
+      "amenities": [
+        "Clubhouse",
+        "Children Play Area",
+        "Visitor Parking",
+        "Plumbing & Electrical Panel"
+      ],
+      "_id": "mock_0qmvngf3q",
+      "createdAt": "2026-07-28T07:13:11.202Z"
+    }
+  ],
+  "Resident": [
+    {
+      "userId": "mock_1qoy4znyq",
+      "societyId": "mock_0qmvngf3q",
+      "flatNumber": "Penthouse B",
+      "ownershipStatus": "owner",
+      "status": "approved",
+      "_id": "mock_pdq6ywhz1",
+      "createdAt": "2026-07-28T07:13:11.255Z"
+    },
+    {
+      "userId": "mock_ifuht6a7j",
+      "societyId": "mock_0qmvngf3q",
+      "flatNumber": "B-302",
+      "ownershipStatus": "owner",
+      "status": "approved",
+      "_id": "mock_e7na5i2x2",
+      "createdAt": "2026-07-28T07:13:11.308Z"
+    },
+    {
+      "userId": "mock_v1yi0gpfz",
+      "societyId": "mock_0qmvngf3q",
+      "flatNumber": "A-104",
+      "ownershipStatus": "owner",
+      "status": "approved",
+      "_id": "mock_891u0rftu",
+      "createdAt": "2026-07-28T07:13:11.361Z"
+    }
+  ],
+  "Supplier": [
+    {
+      "userId": "mock_melbeoiix",
+      "categories": [
+        "Cement",
+        "Sand",
+        "Bricks"
+      ],
+      "serviceRadius": 25,
+      "basePrice": 420,
+      "rating": 4.8,
+      "completionRate": 99,
+      "responseTime": 10,
+      "location": {
+        "lat": 18.482,
+        "lng": 73.896
+      },
+      "availabilityStatus": "online",
+      "_id": "mock_xfo5vavf3",
+      "createdAt": "2026-07-28T07:13:11.415Z"
+    },
+    {
+      "userId": "mock_ly40gh9c2",
+      "categories": [
+        "Steel"
+      ],
+      "serviceRadius": 30,
+      "basePrice": 580,
+      "rating": 4.7,
+      "completionRate": 98,
+      "responseTime": 12,
+      "location": {
+        "lat": 18.472,
+        "lng": 73.882
+      },
+      "availabilityStatus": "online",
+      "_id": "mock_8uauqo840",
+      "createdAt": "2026-07-28T07:13:11.470Z"
+    },
+    {
+      "userId": "mock_goamn3te7",
+      "categories": [
+        "Paint",
+        "Waterproofing",
+        "Painter"
+      ],
+      "serviceRadius": 20,
+      "basePrice": 320,
+      "rating": 4.9,
+      "completionRate": 100,
+      "responseTime": 8,
+      "location": {
+        "lat": 18.485,
+        "lng": 73.888
+      },
+      "availabilityStatus": "online",
+      "_id": "mock_0sc7lrnzg",
+      "createdAt": "2026-07-28T07:13:11.523Z"
+    },
+    {
+      "userId": "mock_p0febzk0t",
+      "categories": [
+        "Plumber",
+        "Plumbing Materials"
+      ],
+      "serviceRadius": 15,
+      "basePrice": 280,
+      "rating": 4.8,
+      "completionRate": 99,
+      "responseTime": 5,
+      "location": {
+        "lat": 18.479,
+        "lng": 73.893
+      },
+      "availabilityStatus": "online",
+      "_id": "mock_gkjgj4rp3",
+      "createdAt": "2026-07-28T07:13:11.578Z"
+    },
+    {
+      "userId": "mock_5717yv96a",
+      "categories": [
+        "Electrician",
+        "Electrical Materials"
+      ],
+      "serviceRadius": 15,
+      "basePrice": 340,
+      "rating": 4.6,
+      "completionRate": 97,
+      "responseTime": 9,
+      "location": {
+        "lat": 18.475,
+        "lng": 73.885
+      },
+      "availabilityStatus": "online",
+      "_id": "mock_ke4zv0nzo",
+      "createdAt": "2026-07-28T07:13:11.631Z"
+    },
+    {
+      "userId": "mock_xb6dx37nb",
+      "categories": [
+        "Bricks"
+      ],
+      "serviceRadius": 12,
+      "basePrice": 350,
+      "rating": 5,
+      "completionRate": 100,
+      "responseTime": 10,
+      "location": {
+        "lat": 12.9716,
+        "lng": 77.5946
+      },
+      "availabilityStatus": "online",
+      "_id": "mock_zfteqjzr1",
+      "createdAt": "2026-07-28T08:32:23.884Z"
+    }
+  ],
+  "Product": [
+    {
+      "supplierId": "mock_melbeoiix",
+      "name": "Ambuja Kawach Cement",
+      "category": "Cement",
+      "description": "Waterproof strength cement bag, 50kg.",
+      "price": 450,
+      "stockQuantity": 800,
+      "imageUrl": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?w=400&q=80",
+      "unit": "bag",
+      "_id": "mock_ye4pik9js",
+      "createdAt": "2026-07-28T07:13:11.416Z"
+    },
+    {
+      "supplierId": "mock_melbeoiix",
+      "name": "River Sand (Velt)",
+      "category": "Sand",
+      "description": "Fine sieved construction river sand for plasters.",
+      "price": 2400,
+      "stockQuantity": 18,
+      "imageUrl": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=400&q=80",
+      "unit": "truck",
+      "_id": "mock_r5v858s1h",
+      "createdAt": "2026-07-28T07:13:11.416Z"
+    },
+    {
+      "supplierId": "mock_melbeoiix",
+      "name": "Red Structural Bricks",
+      "category": "Bricks",
+      "description": "First class kiln-burnt red clay bricks.",
+      "price": 9,
+      "stockQuantity": 20000,
+      "imageUrl": "https://images.unsplash.com/photo-1590069261209-f8e9b8642343?w=400&q=80",
+      "unit": "pcs",
+      "_id": "mock_yykn93qdd",
+      "createdAt": "2026-07-28T07:13:11.416Z"
+    },
+    {
+      "supplierId": "mock_ly40gh9c2",
+      "name": "TATA Tiscon 12mm Rebars",
+      "category": "Steel",
+      "description": "High tensile reinforcement steel rebars.",
+      "price": 61000,
+      "stockQuantity": 50,
+      "imageUrl": "https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?w=400&q=80",
+      "unit": "ton",
+      "_id": "mock_l369ckib3",
+      "createdAt": "2026-07-28T07:13:11.470Z"
+    }
+  ],
+  "Project": [
+    {
+      "ownerId": "mock_ifuht6a7j",
+      "name": "3BHK House Construction",
+      "description": "New duplex construction near Green Valley limits, Pune.",
+      "budget": 2500000,
+      "status": "in_progress",
+      "workforceCount": 8,
+      "_id": "mock_ysh3e3hoh",
+      "createdAt": "2026-07-28T07:13:11.309Z"
+    },
+    {
+      "ownerId": "mock_v1yi0gpfz",
+      "name": "Apartment Renovation",
+      "description": "Laminated flooring, modular kitchen fittings, and bathroom plumbing revamp.",
+      "budget": 800000,
+      "status": "planning",
+      "workforceCount": 3,
+      "_id": "mock_ccs7ahj8j",
+      "createdAt": "2026-07-28T07:13:11.361Z"
+    }
+  ],
+  "Booking": [],
+  "Payment": []
+}

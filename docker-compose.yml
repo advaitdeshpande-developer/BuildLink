@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+  mongodb:
+    image: mongo:latest
+    container_name: buildlink_db
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - buildlink_net
+
+  backend:
+    build: ./backend
+    container_name: buildlink_backend
+    ports:
+      - "5000:5000"
+    environment:
+      - PORT=5000
+      - MONGODB_URI=mongodb://mongodb:27017/buildlink
+      - JWT_SECRET=buildlink_core_secret_key_9988
+    depends_on:
+      - mongodb
+    networks:
+      - buildlink_net
+
+  frontend:
+    build: ./frontend
+    container_name: buildlink_frontend
+    ports:
+      - "3000:3000"
+    depends_on:
+      - backend
+    networks:
+      - buildlink_net
+
+volumes:
+  mongo_data:
+
+networks:
+  buildlink_net:
+    driver: bridge
